@@ -310,6 +310,8 @@ Full-stack platforms you can self-host or white-label. Leonardo AI charges $12�
 |---|---|---|---|
 | [My Podcast Studio](./ai_agents/my-podcast) · [↗ GitHub](https://github.com/SamurAIGPT/my-podcast) | AI voiceover and podcast narration with MiniMax Speech 2.6 | ElevenLabs ($5–$99/mo, $80M ARR), Murf AI ($29/mo) | [Demo](https://my-podcast.vercel.app/) |
 | [AI Voice Agent](./ai_agents/AI-Voice-Agent) · [↗ GitHub](https://github.com/Anil-matcha/AI-Voice-Agent) | Self-hosted AI voice agent with speech-to-speech conversation | Bland.ai ($0.09/min), Vapi ($0.05/min), Retell AI ($0.07/min) | — |
+| [AudioSmith](https://actnow.dev/audiosmith) · [↗ GitHub](https://github.com/hehehai/AudioSmith) | Local-first macOS studio for TTS, voice design/cloning, audiobooks, dubbing, and transcription (AGPL-3.0) | ElevenLabs ($5–$99/mo) | [Site](https://actnow.dev/audiosmith) |
+| [VoxtMini](https://actnow.dev/voxtmini) · [↗ GitHub](https://github.com/hehehai/VoxtMini) | Open-source macOS app for local voice dictation, translation, and rewrite in any app (Apache-2.0) | Wispr Flow ($15/mo), Superwhisper ($8.49/mo) | [Site](https://actnow.dev/voxtmini) |
 
 ---
 
