@@ -299,6 +299,7 @@ Full-stack platforms you can self-host or white-label. Leonardo AI charges $12�
 | [Open Claude Tag](https://github.com/Anil-matcha/open-claude-tag) | Self-hostable, channel-native Slack AI teammate with shared channel memory, skill creation, and multi-LLM support | Claude Tag, Slack AI, Botpress | — |
 | [Open Grok Bot](https://github.com/Anil-matcha/open-grok-bot) | Local-first AI workspace for bot personas, multimodal chat, voice dictation, governed computer use, and connectors over MUAPI | ChatGPT, Open WebUI, Claude Desktop | — |
 | [LLM Wiki Agent](https://github.com/SamurAIGPT/llm-wiki-agent) | A personal knowledge base that builds and maintains itself — drop in sources, get an interlinked wiki | Notion AI ($10/mo), Mem ($10/mo) | — |
+| [oleg-x402-tools](https://x402.fored.id) | Agent verification & developer utilities hub exposing 346 HTTP routes and 687 remote MCP tools (`https://x402.fored.id/mcp`) with pay-per-call x402 Base USDC & Tempo MPP | RapidAPI, Composio | [Live](https://x402.fored.id) |
 
 ---
 
