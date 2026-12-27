@@ -301,6 +301,7 @@ Full-stack platforms you can self-host or white-label. Leonardo AI charges $12�
 | [LLM Wiki Agent](https://github.com/SamurAIGPT/llm-wiki-agent) | A personal knowledge base that builds and maintains itself — drop in sources, get an interlinked wiki | Notion AI ($10/mo), Mem ($10/mo) | — |
 
 ---
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, DeepSeek, and Perplexity conversations to clean PDF, Markdown, or JSON locally.
 
 ## 🎵 Audio & Voice
 
