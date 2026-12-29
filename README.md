@@ -171,6 +171,7 @@ Full-stack platforms you can self-host or white-label. Leonardo AI charges $12�
 | [Open Poe AI](./platforms/Open-Poe-AI) · [↗ GitHub](https://github.com/Anil-matcha/Open-Poe-AI) | Self-hosted multi-model AI chat — GPT, Claude, Gemini, Llama, bring your own keys | Poe AI ($20/mo), ChatGPT Plus ($20/mo) | ⭐ 241 |
 | [Open AI Agents Hub](https://github.com/Anil-matcha/open-ai-agents-hub) | Self-hosted platform for reusable chat, image, video, and audio agents with an agent library and builder | Dify, Botpress, AnythingLLM | ⭐ 14 |
 | [Vibe Workflow](https://github.com/SamurAIGPT/Vibe-Workflow) | Node-based AI workflow builder for generative image & video pipelines | Weavy, Krea Nodes, FloraFauna AI | ⭐ 507 |
+| [Alook](https://alook.ai) · [↗ GitHub](https://github.com/alookai/alook) | Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents (zero per-seat fees) | Slack + Paid AI Team Chats | ![GitHub stars](https://img.shields.io/github/stars/alookai/alook?style=social) |
 | [PixelRelay](https://github.com/SamurAIGPT/pixelrelay) | Self-hosted unified API for generative media — one webhook endpoint across Fal, Replicate, with failover | fal.ai, Replicate, Together | ⭐ 14 |
 
 ---
